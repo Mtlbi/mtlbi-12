@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Billing POS</string>
+    <string name="pos">POS</string>
+    <string name="products">Products</string>
+    <string name="history">History</string>
+    <string name="cart">Cart</string>
+    <string name="checkout">Checkout</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="remove">Remove</string>
+    <string name="total">Total</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="tax">Tax</string>
+    <string name="discount">Discount</string>
+    <string name="complete_sale">Complete Sale</string>
+    <string name="cash">Cash</string>
+    <string name="card">Card</string>
+    <string name="search_products">Search products...</string>
+    <string name="no_items_in_cart">No items in cart</string>
+    <string name="transaction_complete">Transaction Complete</string>
+    <string name="print_receipt">Print Receipt</string>
+    <string name="new_sale">New Sale</string>
+</resources>
